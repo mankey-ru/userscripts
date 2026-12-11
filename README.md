@@ -75,3 +75,8 @@ Dev tool for this repo's tests. Its menu command **Save fixture** downloads the 
 ## License
 
 See [LICENSE](LICENSE).
+
+## Author
+
+- GitHub: https://github.com/mankey-ru
+- LinkedIn: https://www.linkedin.com/in/pavel-pro
